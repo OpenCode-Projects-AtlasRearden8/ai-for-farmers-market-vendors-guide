@@ -1,0 +1,6 @@
+Problem: A one-person sourdough and vegetable vendor spends Friday night hand-lettering a stall sign, second-guessing a $7 loaf price, and skipping the weekly customer email because there is no time left; on Saturday a rainy forecast turns into a rushed, unplanned setup and lost sales.
+Who: Small farmers, cottage bakers, jam makers, and other food makers who sell at one or two weekend farmers markets and handle signs, prices, weather, and customer messages alone.
+Today: They scribble prices on scrap paper, copy neighbors' pricing, text photos of chalkboard signs to friends for feedback, and rebuild their setup from memory when weather changes; this burns the few evening hours they have and costs repeat customers because nothing is written down or followed up.
+Alternatives: General AI chatbots give generic marketing copy without knowing market rules, cottage-food labeling, or the vendor's own voice; platform blogs and vendor Facebook groups are scattered, platform-specific tips with no combined signage, pricing, weather, and follow-up system.
+Why this wins: One calm plain-English manual pairs reusable AI prompts with the vendor's own words, printable price sheets and market-day checklists, and a simple habit of confirming food-safety and market rules with organizers before anything goes on a sign or into an email.
+VERDICT: BUILD
