@@ -115,6 +115,40 @@ See you at [market],
 
 ---
 
+## 7. Answering a product or ingredient question
+
+**Subject:** Your question about [product]
+
+Hi [first name],
+
+Thanks for asking about [product]. [Answer with facts you have checked, such as the ingredients, allergen information, or how it is made.]
+
+The label lists [ingredients and allergens]. If you need more detail, let me know and I will check my batch records and get back to you by [date].
+
+Best,
+[Your name]
+[Business name]
+
+---
+
+## 8. Responding to a concern or complaint
+
+**Subject:** Following up on your note
+
+Hi [first name],
+
+Thank you for telling me about your experience with [product]. I am sorry it was not what you expected, and I want to understand what happened.
+
+Could you share the date and market, the product and any batch code, and what you noticed? I will review it and follow up with you by [date].
+
+If this involves a possible illness or a food-safety issue, please also contact [market organizer or local health department]. I will contact them as well and follow their guidance.
+
+Sincerely,
+[Your name]
+[Business name]
+
+---
+
 ## A note on tone
 
 The best follow-up sounds like something you would actually say at the table. If a line feels stiff, say it out loud and write down the version that comes out of your mouth. You can also ask an AI tool to trim a template, but keep the facts and the warmth. The customer is not a lead; they are a neighbor who bought something you made.

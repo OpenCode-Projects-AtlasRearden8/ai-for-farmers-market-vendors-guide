@@ -175,7 +175,10 @@ function excerptOf(markdown) {
     if (/^\s*$/.test(line) || /^#{1,6}\s+/.test(line)) continue;
     const text = stripInline(line);
     if (text.length > 0) {
-      return text.length > 180 ? text.slice(0, 177).trimEnd() + "..." : text;
+      if (text.length <= 180) return text;
+      const cut = text.slice(0, 180);
+      const lastSpace = cut.lastIndexOf(" ");
+      return `${(lastSpace > 0 ? cut.slice(0, lastSpace) : cut).trimEnd()}...`;
     }
   }
   return "";
@@ -192,6 +195,7 @@ function page({ title, stylesheet, body, description }) {
 <link rel="stylesheet" href="${stylesheet}">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 ${body}
 </body>
 </html>
@@ -212,9 +216,9 @@ function chapterPage({ title, content, previous, next, stylesheet }) {
     stylesheet,
     description: `${title} — a plain-English chapter from The Weekend Market Vendor's AI Companion.`,
     body: `<header class="site-header">
-  <nav class="chapter-nav">${nav}</nav>
+  <nav class="chapter-nav" aria-label="Chapter navigation">${nav}</nav>
 </header>
-<main class="chapter">
+<main class="chapter" id="main-content">
 ${content}
 </main>
 <footer class="site-footer">
@@ -245,10 +249,10 @@ function indexPage(chapters) {
   <h1>The Weekend Market Vendor's AI Companion</h1>
   <p class="lede">You handle the tent, the cooler, the signs, the prices, the weather, and the customer emails. This guide helps with the writing and the planning without turning you into a marketing department.</p>
 </header>
-<main class="home">
+<main class="home" id="main-content">
   <section class="panel">
     <h2>Start here</h2>
-    <p>Read in order, or jump to the problem that is keeping you up on Friday night. Each chapter includes reusable AI prompts, a plain-English checklist, and a reminder to confirm official rules with your market organizer and local health department.</p>
+    <p>Read in order, or jump to the problem that is keeping you up on Friday night. The core chapters include reusable AI prompts, plain-English guidance, and a reminder to confirm official rules with your market organizer and local health department.</p>
   </section>
   <section class="chapter-list" aria-label="Chapters">
 ${cards}
@@ -336,9 +340,9 @@ function build() {
     stylesheet: "../style.css",
     description: "Six short follow-up email templates for market vendors, plus a plain Markdown copy for editing.",
     body: `<header class="site-header">
-  <nav class="chapter-nav"><a href="../index.html">Guide home</a><a href="follow-up-emails.md">Plain Markdown to copy</a></nav>
+  <nav class="chapter-nav" aria-label="Chapter navigation"><a href="../index.html">Guide home</a><a href="follow-up-emails.md">Plain Markdown to copy</a></nav>
 </header>
-<main class="chapter">
+<main class="chapter" id="main-content">
 ${renderMarkdown(followUpMarkdown)}
 </main>
 <footer class="site-footer">

@@ -105,6 +105,14 @@ Write three short social captions for this photo and market. One should be a loc
 
 Use local hashtags if they are genuinely used in your area, but do not stuff a caption with twenty of them. A tag for the market and the town is usually enough.
 
+For a Saturday at Riverside, the three captions might read:
+
+- "At Riverside until 1 today: first sweet corn, cherry tomatoes, and peach jam. Come say hello."
+- "The peach jam is small-batch and almost gone. Made Wednesday with fruit from the orchard down the road."
+- "Thanks for a good morning, Riverside. Next market is Saturday the 14th. The rye will be back."
+
+Your voice may be quieter, funnier, or more practical. The structure is the point: where, what, and one human note.
+
 ## Follow-up templates
 
 Follow-ups are where small vendors win. A customer who asked about a special order, a regular who missed a week, or someone who bought a gift deserves a short note. The [follow-up templates](../templates/follow-up-emails.md) in this guide cover the common situations:
@@ -114,10 +122,32 @@ Follow-ups are where small vendors win. A customer who asked about a special ord
 - A special-order confirmation with pickup details.
 - A weather or schedule change.
 - A gentle "we missed you" note to a regular.
+- An answer to a product or ingredient question.
+- A calm response to a concern or complaint.
 
 Open the templates file and copy the one you need. Replace the bracketed details with real information, and keep it short. A follow-up is not a sales letter. It is a human check-in with a clear next step.
 
 When you use a template, personalize at least one line. "I remember you asked about the low-sugar jam" is worth more than a perfect paragraph that could have been sent to anyone.
+
+## When a customer has a question or a concern
+
+Not every email is a marketing follow-up. Sometimes someone asks whether the granola contains nuts, or tells you the jam lid was loose. Answer these quickly and plainly.
+
+For a product question:
+
+- Check the label and your recipe before you answer. Do not guess about ingredients or allergens.
+- If you are unsure, say so and promise a follow-up time. Then check with your records or your kitchen.
+- Use the product-question template, and keep the answer specific.
+
+For a concern or complaint:
+
+- Thank the person for telling you. Do not argue, speculate, or get defensive.
+- Ask for the date, product, batch code if you have one, and what happened. Keep the message.
+- If someone reports illness or a possible safety problem, contact your market organizer and local health department and follow their instructions. Do not try to resolve a safety issue by email alone.
+- Do not offer medical advice, diagnose anyone, or promise a specific outcome.
+- Tell the customer what you will do next and by when.
+
+Do not paste the customer's private details into an AI tool. If you need help with wording, describe the situation without names, email addresses, or order details. The rule from the start of this guide still applies: AI drafts, you decide, and a human verifies anything involving safety.
 
 ## A simple monthly calendar
 

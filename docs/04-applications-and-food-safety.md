@@ -70,6 +70,16 @@ Draft: [paste]
 
 After AI drafts, read the answer aloud. If you would not say it to the market manager's face, rewrite it. Organizers talk to each other, and a reputation for honesty is worth more than a polished paragraph.
 
+### A sample answer you can adapt
+
+Here is a fictional answer to a common question. Replace the bracketed details with your real facts.
+
+Question: "Describe your business and production methods in 150 words or fewer."
+
+> Cedar Street Bakehouse is a one-person bakery in [town] making naturally leavened bread and seasonal pastries. I bake in a licensed shared kitchen on Wednesdays and Fridays, and I sell at [market] on Saturdays. My regular lineup includes sourdough, rye, and seasonal scones; availability changes with the season. Every package is labeled with ingredients, allergens, and net weight, and I follow the temperature and handling rules for my product category. I hold the permits and insurance required for my operation, and I can provide copies. I am applying because [specific reason, such as the market's Saturday crowd or a gap in rye bread]. I am a small producer, and I would rather sell a focused list well than promise more than I can make.
+
+Notice what the sample does. It names the production setup instead of calling it "commercial-grade." It lists a focused product line. It says what is on the label. It offers proof of permits and insurance. It gives a specific reason for wanting the market. It does not claim to be the best, the healthiest, or the only one of its kind.
+
 ## The food-safety questions you must confirm
 
 Food-safety rules are local. The same product can be allowed in one state and restricted in another, and markets can add their own requirements. You do not need to memorize the whole system, but you do need to know which questions apply to you and who to ask.
